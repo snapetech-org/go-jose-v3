@@ -32,4 +32,4 @@ import OpenPGP. Consumers must also scan their actual application binaries.
 
 CI uses private ephemeral Linux x64 JIT guests. Missing capacity leaves jobs
 queued. Public pull requests do not execute automatically; reviewed main
-revisions use the explicit private workflow. CodeQL remains disabled.
+revisions use the explicit private workflow. CodeQL is allowed.
