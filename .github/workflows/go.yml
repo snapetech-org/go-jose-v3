@@ -1,4 +1,4 @@
-# ng-runner-policy: private-jit-only-v1
+# ng-runner-policy: hosted-compatible-v1
 name: Go
 run-name: action:${{ inputs.action_tag }}:pool:${{ inputs.runner_pool_tag }}
 on:
@@ -10,7 +10,7 @@ on:
         required: true
       runner_pool_tag:
         type: choice
-        options: [private]
+        options: [public]
         required: true
 permissions:
   contents: read
@@ -21,7 +21,7 @@ jobs:
   go126:
     name: Go 1.26 compatibility
     if: github.ref == 'refs/heads/main'
-    runs-on: ${{ fromJSON(format('{{"group":"ng-shared-main-jit","labels":["self-hosted","linux","x64","ng-shared-main-go-jose-v3","ng-main-run-{0}","gha-{0}-go126"]}}', github.run_id)) }}
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -35,7 +35,7 @@ jobs:
   go127:
     name: Go 1.27 compatibility
     if: github.ref == 'refs/heads/main'
-    runs-on: ${{ fromJSON(format('{{"group":"ng-shared-main-jit","labels":["self-hosted","linux","x64","ng-shared-main-go-jose-v3","ng-main-run-{0}","gha-{0}-go127"]}}', github.run_id)) }}
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -49,7 +49,7 @@ jobs:
   govulncheck:
     name: Reachable vulnerability check
     if: github.ref == 'refs/heads/main'
-    runs-on: ${{ fromJSON(format('{{"group":"ng-shared-main-jit","labels":["self-hosted","linux","x64","ng-shared-main-go-jose-v3","ng-main-run-{0}","gha-{0}-govulncheck"]}}', github.run_id)) }}
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262

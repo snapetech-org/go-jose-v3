@@ -30,6 +30,5 @@ base. Govulncheck reports no reachable or imported-package findings; the
 x/crypto module's unused OpenPGP warning remains visible. This library does not
 import OpenPGP. Consumers must also scan their actual application binaries.
 
-CI uses private ephemeral Linux x64 JIT guests. Missing capacity leaves jobs
-queued. Public pull requests do not execute automatically; reviewed main
-revisions use the explicit private workflow. CodeQL is allowed.
+CI uses GitHub-hosted Linux x64 runners. Public pull requests do not execute
+automatically; reviewed main revisions use the explicit manual workflow. CodeQL is allowed.
