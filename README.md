@@ -1,5 +1,15 @@
 # Maintained v3 security compatibility fork
 
+<p align="center">
+  <a href="https://github.com/snapetech-org/go-jose-v3/actions/workflows/go.yml"><img src="https://github.com/snapetech-org/go-jose-v3/actions/workflows/go.yml/badge.svg" alt="Go checks status"></a>
+  <a href="https://github.com/snapetech-org/go-jose-v3/tags"><img src="https://img.shields.io/github/v/tag/snapetech-org/go-jose-v3?sort=date&amp;label=tag&amp;color=007ec6" alt="Latest fork tag"></a>
+  <a href="go.mod"><img src="https://img.shields.io/badge/module-go.mod-007d9c?logo=go&amp;logoColor=white" alt="module go.mod"></a>
+  <br>
+  <a href="https://github.com/go-jose/go-jose"><img src="https://img.shields.io/badge/base-go--jose%20v3-873aac" alt="base go-jose v3"></a>
+  <a href="BACKPORT.md"><img src="https://img.shields.io/badge/backport-notes-32699b" alt="backport notes"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-de5a32" alt="license Apache-2.0"></a>
+</p>
+
 This repository backports the complete CVE-2026-116587 fix while retaining the
 v3 API. See [BACKPORT.md](BACKPORT.md) for provenance, the pinned module
 replacement, compatibility limits and validation. New applications should use
