@@ -5,9 +5,11 @@ v3 API. See [BACKPORT.md](BACKPORT.md) for provenance, the pinned module
 replacement, compatibility limits and validation. New applications should use
 maintained upstream v4 or newer.
 
----
+[Backport and limits](BACKPORT.md) · [Module declaration](go.mod) · [Examples](#examples) · [Security reports](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
-# Go JOSE
+**Maintaining a v3 application?** Read the pinned replacement and validation notes before changing the module graph. Run the application’s compatibility tests against the resolved dependency. The examples below include other major versions, so check the import path when adapting them.
+
+## Go JOSE
 
 ### Versions
 
